@@ -1,0 +1,15 @@
+.everychan-settings { max-width: 780px; }
+.everychan-settings .everychan-section { margin: 24px 0; padding: 20px 24px; border: 1px solid #c3c4c7; background: #fff; }
+.everychan-settings h2 { margin-top: 0; }
+.everychan-settings p { max-width: 68ch; }
+.everychan-settings .form-table th { width: 150px; }
+.everychan-settings .form-table td { overflow-wrap: anywhere; }
+.everychan-settings .everychan-status { display: inline-block; margin-inline-start: 8px; padding: 2px 8px; border: 1px solid #c3c4c7; border-radius: 3px; color: #50575e; font-size: 12px; line-height: 1.6; vertical-align: middle; }
+.everychan-settings details { margin: 16px 0; }
+.everychan-settings summary { width: fit-content; color: #2271b1; cursor: pointer; }
+.everychan-settings .everychan-disconnect { margin-top: 20px; }
+.everychan-settings .notice { margin: 20px 0; }
+@media (max-width: 600px) {
+	.everychan-settings .everychan-section { padding: 20px 16px; }
+	.everychan-settings .form-table th { width: auto; }
+}
